@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assignment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#111;
+}
+
+/* Navbar */
+.navbar{
+    background:#1f1f1f;
+    color:#fff;
+    padding:15px 40px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    font-weight:600;
+}
+
+/* Hero Section */
+<section class="hero">
+    <div class="hero-text">
+        <h1>Navigating the digital landscape for success</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptates.</p>
+        <button class="btn">Get Started</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Digital Marketing">
+    </div>
+</section>
+
+.hero{
+    padding:80px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#a6ff00;
+    border:none;
+    border-radius:6px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* Cards Section */
+.cards{
+    padding:60px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card.green{
+    background:#a6ff00;
+}
+
+.card.dark{
+    background:#1f1f1f;
+    color:#fff;
+}
+
+/* FAQ Section */
+.faq{
+    padding:70px 10%;
+}
+
+.faq h2{
+    margin-bottom:25px;
+}
+
+.faq-item{
+    background:#fff;
+    margin-bottom:10px;
+    padding:15px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:500;
+}
+
+/* Testimonial */
+.testimonial{
+    padding:60px 10%;
+    background:#1f1f1f;
+    color:#fff;
+    text-align:center;
+}
+
+/* Contact */
+.contact{
+    padding:60px 10%;
+}
+
+.contact form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin-bottom:15px;
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.contact button{
+    padding:12px;
+    background:#a6ff00;
+    border:none;
+    font-weight:600;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+/* Footer */
+.footer{
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    Assignment
+</div>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Navigating the digital landscape for success</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptates.</p>
+        <button class="btn">Get Started</button>
+    </div>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>SEO Optimization</h3>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+
+    <div class="card green">
+        <h3>Content Marketing</h3>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+
+    <div class="card dark">
+        <h3>Analytics</h3>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+
+    <div class="card">
+        <h3>Business Strategy</h3>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+</section>
+
+<section class="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">What services do you provide?</div>
+    <div class="faq-item">How much does it cost?</div>
+    <div class="faq-item">How long does it take?</div>
+    <div class="faq-item">Do you offer support?</div>
+</section>
+
+<section class="testimonial">
+    <h2>What Our Clients Say</h2>
+    <p>"Amazing service and outstanding results!"</p>
+</section>
+
+<section class="contact">
+    <h2 style="text-align:center;margin-bottom:20px;">Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<div class="footer">
+    © 2026 Assignment. All rights reserved.
+</div>
+
+</body>
+</html>
